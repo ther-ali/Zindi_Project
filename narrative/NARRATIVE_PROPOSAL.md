@@ -63,7 +63,7 @@ Rivne Energy Advisor is an open-source assistant, built on the GENIE AI framewor
 
 ## 3. Team Capability (20%)
 
-**Team.** `[Team name]`, 4 members. `[For each member, 1–2 lines: role on this project, relevant experience, one concrete past project. Example structure only:]`
+**Team.** IraqYP, 4 members. `[For each member, 1–2 lines: role on this project, relevant experience, one concrete past project. Example structure only:]`
 
 | Member | Role on this project | Relevant experience |
 | --- | --- | --- |
