@@ -1,0 +1,22 @@
+# Core (CPU-friendly)
+pandas>=2.2
+openpyxl>=3.1
+pypdf>=5.0
+python-docx>=1.1
+rank-bm25>=0.2.2
+pyyaml>=6.0
+tqdm>=4.66
+pytest>=8.0
+# Spatial (install when spatial questions are tackled)
+shapely>=2.0
+# geopandas>=1.0     # uncomment on Colab/Kaggle or once GDAL wheels are fine on your OS
+# Readers for raster, LiDAR and IFC sources (Test cases use .tif, .laz and .ifc files)
+rasterio>=1.4
+laspy[lazrs]>=2.5
+ifcopenshell>=0.8
+# Dense retrieval + LLM (heavy; GPU recommended -> Kaggle/Colab)
+# sentence-transformers>=3.0
+# transformers>=4.46
+# torch
+# accelerate
+odfpy>=1.4

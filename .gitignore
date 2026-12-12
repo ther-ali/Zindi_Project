@@ -1,0 +1,10 @@
+data/*
+!data/README.md
+outputs/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.hf_cache/
